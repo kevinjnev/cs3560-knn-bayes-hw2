@@ -1,9 +1,10 @@
 #-------------------------------------------------------------------------
 # AUTHOR: Kevin Nevarez
 # FILENAME: knn.py
-# SPECIFICATION: 
+# SPECIFICATION: Trains a knn model on the email classification data and tests
+#               its accuracy with a test set, predicting whether an email is spam or ham.
 # FOR: CS 4210- Assignment #2
-# TIME SPENT: 
+# TIME SPENT: 1 hr
 #-----------------------------------------------------------*/
 
 #IMPORTANT NOTE: YOU ARE ALLOWED TO USE ANY PYTHON LIBRARY TO COMPLETE THIS PROGRAM
@@ -77,8 +78,3 @@ for i in range(len(db)):
 #--> add your Python code here
 error_rate = 1 - (correct_predictions / num_of_predictions)
 print("error rate: " + str(error_rate))
-
-
-
-
-

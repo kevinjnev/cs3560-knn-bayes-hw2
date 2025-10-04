@@ -13,7 +13,6 @@
 #Importing some Python libraries
 from sklearn import tree
 import pandas as pd
-import numpy as np
 
 dataSets = ['contact_lens_training_1.csv', 'contact_lens_training_2.csv', 'contact_lens_training_3.csv']
 
@@ -28,7 +27,6 @@ for ds in dataSets:
 
     #Reading the training data in a csv file using pandas
     # --> add your Python code here
-    dbTraining = []
     df_training = pd.read_csv(ds)
     for _, row in df_training.iterrows():
         dbTraining.append(row.tolist())
@@ -53,8 +51,7 @@ for ds in dataSets:
     #--> add your Python code here
     
     for row in dbTraining:
-        row_in_y = [lens_rec_map[row[4]]]
-        Y.append(row_in_y)
+        Y.append(lens_rec_map[row[4]])
 
     accuracy_list = []
     #Loop your training and test tasks 10 times here
